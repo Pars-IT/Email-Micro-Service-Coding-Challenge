@@ -5,7 +5,7 @@
 To start this application, you need to do following steps:
 
 ```
-git clone git@github.com:cpkgroup/takeaway.git
+git clone git@github.com:Pars-IT/Email-Micro-Service-Coding-Challenge.git
 ```
 
 - Run from the project root:
@@ -132,8 +132,8 @@ POST http://localhost/api/email
 ```
 POST http://localhost/api/email
 {
-  "fromName": "Takeaway Challenge",
-  "fromEmail": "challenge@takeaway.com",
+  "fromName": "Email Micro Service Coding Challenge",
+  "fromEmail": "info@parsit.nl",
   "subject": "Test Email",
   "body": "Hello _Mohamad_! This is a test email!",
   "bodyTextPart": "Hello Mohamad! This is a test email!",
